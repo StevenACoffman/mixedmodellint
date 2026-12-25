@@ -9,7 +9,7 @@ require (
 	github.com/owenrumney/go-sarif/v3 v3.3.2
 	github.com/peterbourgon/ff/v4 v4.0.0-beta.1
 	github.com/pganalyze/pg_query_go/v6 v6.2.5
-	github.com/wasilibs/go-pgquery v0.0.0-20261027025405-3048dd293555
+	github.com/wasilibs/go-pgquery v0.0.0-20261224024513-1076f2164d90
 	golang.org/x/text v0.43.0
 	golang.org/x/tools v0.52.0
 	google.golang.org/protobuf v1.36.12
@@ -25,5 +25,5 @@ require (
 	github.com/xeipuuv/gojsonschema v1.2.0 // indirect
 	golang.org/x/mod v0.42.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 )
